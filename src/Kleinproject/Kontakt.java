@@ -3,10 +3,10 @@ package Kleinproject;
 
 
 public class Kontakt {
-    String vorname;
-    String nachname;
-    String telefonnummer;
-    String email;
+  private   String vorname;
+   private String nachname;
+  private   String telefonnummer;
+   private String email;
 
     public String getEmail() {
         return email;
@@ -45,5 +45,9 @@ public class Kontakt {
         this.nachname= nachname;
         this.telefonnummer= telefonnummer;
         this.email= email;
+    }
+    @Override
+    public String toString() {
+        return vorname + " " + nachname + " | " + telefonnummer + " | " + email;
     }
 }
