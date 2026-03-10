@@ -25,7 +25,11 @@ private Kontakt kontakt;
         setSize(600, 400);
         setTitle("Konto");
         setDefaultCloseOperation(EXIT_ON_CLOSE);
+
+        String[] columNames = {"Vorname", "Nachname", "Telefon", "E-Mail"};
         setVisible(true);
+
+
     }
     public static void main(String[] args) {
 
